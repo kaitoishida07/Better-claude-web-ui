@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Better Claude UI (Unofficial)",
+  "version": "1.0.0",
+  "description": "Unofficial theme for claude.ai: glass look, video backgrounds, fonts and chat colors.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://claude.ai/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
